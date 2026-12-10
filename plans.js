@@ -43,7 +43,7 @@ const PLANS = [
   },
   {
     name: "Common-Mode Current (CMC): The Unwanted Antenna",
-    specs: "What is CMC and Why RF Choking is Essential and Effective",
+    specs: "What is CMC, Why RF Choking is Essential and Effective",
     category: "Primers & Reference",
     href: "https://bit.ly/KJ6ERCommonMode",
   },
