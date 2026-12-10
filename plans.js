@@ -46,7 +46,6 @@ const PLANS = [
     specs: "An Introduction to the Smith Chart and How To Use It",
     category: "Primers & Reference",
     href: "https://bit.ly/KJ6ERSmithChart",
-    beta: true,
   },
   {
     name: "Space Weather Metrics Guide",
