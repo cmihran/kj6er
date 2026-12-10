@@ -42,6 +42,12 @@ const PLANS = [
     href: "https://bit.ly/KJ6ERAntennasPrimer2",
   },
   {
+    name: "Common-Mode Current (CMC): The Unwanted Antenna",
+    specs: "What is CMC and Why RF Choking is Essential and Effective",
+    category: "Primers & Reference",
+    href: "https://bit.ly/KJ6ERCommonMode",
+  },
+  {
     name: "Smith Chart: Making RF Impedance Visible",
     specs: "An Introduction to the Smith Chart and How To Use It",
     category: "Primers & Reference",
