@@ -7,6 +7,7 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
 // =========================================================
 (function renderPlansSection() {
   const container = document.getElementById("plans-container");
+  const guidesContainer = document.getElementById("guides-container");
   const primersContainer = document.getElementById("primers-container");
   if (typeof PLANS === "undefined") return;
 
@@ -64,6 +65,10 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
   if (container) {
     const order = (typeof CATEGORY_ORDER !== "undefined" && CATEGORY_ORDER) || [];
     container.innerHTML = renderGroups(order);
+  }
+  if (guidesContainer) {
+    const guidesOrder = (typeof GUIDES_CATEGORY_ORDER !== "undefined" && GUIDES_CATEGORY_ORDER) || [];
+    guidesContainer.innerHTML = renderGroups(guidesOrder);
   }
   if (primersContainer) {
     const primersOrder = (typeof PRIMERS_CATEGORY_ORDER !== "undefined" && PRIMERS_CATEGORY_ORDER) || [];

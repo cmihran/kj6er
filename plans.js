@@ -20,7 +20,9 @@ const CATEGORY_ORDER = [
   "Parasitic & Phased Arrays",
 ];
 
-const PRIMERS_CATEGORY_ORDER = ["Primers & Reference"];
+const GUIDES_CATEGORY_ORDER = ["Every-Ham Guides"];
+
+const PRIMERS_CATEGORY_ORDER = ["Primers"];
 
 const PLANS = [
   // ---- Overview ----
@@ -30,53 +32,54 @@ const PLANS = [
     category: "Overview",
     href: "https://bit.ly/KJ6ERAntennasFamily",
   },
-  // ---- Primers & Reference ----
+  // ---- Primers ----
   {
     name: "KJ6ER Antennas Primer 1",
     specs: "In-depth Research, Analyses and KJ6ER Antennas Guide",
-    category: "Primers & Reference",
+    category: "Primers",
     href: "https://bit.ly/KJ6ERAntennasPrimer1",
   },
   {
     name: "KJ6ER Antennas Primer 2",
     specs: "Antenna System Efficiency: Effective Radiated Power (ERP)",
-    category: "Primers & Reference",
+    category: "Primers",
     href: "https://bit.ly/KJ6ERAntennasPrimer2",
   },
+  // ---- Every-Ham Guides (alphabetical) ----
   {
     name: "Common-Mode Current (CMC): The Unwanted Antenna",
     specs: "What is CMC, Why RF Choking is Essential and Effective",
-    category: "Primers & Reference",
+    category: "Every-Ham Guides",
     href: "https://bit.ly/KJ6ERCommonMode",
   },
   {
     name: "Smith Chart: Making RF Impedance Visible",
     specs: "An Introduction to the Smith Chart and How To Use It",
-    category: "Primers & Reference",
+    category: "Every-Ham Guides",
     href: "https://bit.ly/KJ6ERSmithChart",
   },
   {
     name: "Space Weather Metrics Guide",
     specs: "Understanding the Most Important Space Weather Metrics",
-    category: "Primers & Reference",
+    category: "Every-Ham Guides",
     href: "https://bit.ly/KJ6ERSpaceWeather",
   },
   {
     name: "Sporadic-E Propagation",
     specs: "Leveraging Sporadic-E with KJ6ER 6-Meter Antennas",
-    category: "Primers & Reference",
+    category: "Every-Ham Guides",
     href: "https://bit.ly/KJ6ERSporadicE",
   },
   {
     name: "Summer Doldrums & Solar Minimum",
     specs: "Understanding the Summer Doldrums and the Solar Minimum",
-    category: "Primers & Reference",
+    category: "Every-Ham Guides",
     href: "https://bit.ly/KJ6ERSummerDoldrums",
   },
   {
     name: "Summer Field Day and Portable Antennas",
     specs: "Deploying KJ6ER Antennas during the ARRL Summer Field Day",
-    category: "Primers & Reference",
+    category: "Every-Ham Guides",
     href: "https://bit.ly/KJ6ERSummerFieldDay",
   },
 

@@ -418,6 +418,7 @@ main {
 .plans-search__input::placeholder { color: var(--muted-2); font-style: italic; }
 
 #plans-container,
+#guides-container,
 #primers-container,
 #newsletters-container,
 #ham-sites-container,
@@ -442,20 +443,24 @@ main {
 #music-container:has(.lyrics[open]) { max-height: min(75vh, 640px); }
 #featured-container { max-height: 220px; }
 #plans-container,
+#guides-container,
 #primers-container { max-height: 342px; }
 #plans-container::-webkit-scrollbar,
+#guides-container::-webkit-scrollbar,
 #primers-container::-webkit-scrollbar,
 #newsletters-container::-webkit-scrollbar,
 #ham-sites-container::-webkit-scrollbar,
 #music-container::-webkit-scrollbar,
 #featured-container::-webkit-scrollbar { width: 10px; }
 #plans-container::-webkit-scrollbar-track,
+#guides-container::-webkit-scrollbar-track,
 #primers-container::-webkit-scrollbar-track,
 #newsletters-container::-webkit-scrollbar-track,
 #ham-sites-container::-webkit-scrollbar-track,
 #music-container::-webkit-scrollbar-track,
 #featured-container::-webkit-scrollbar-track { background: transparent; }
 #plans-container::-webkit-scrollbar-thumb,
+#guides-container::-webkit-scrollbar-thumb,
 #primers-container::-webkit-scrollbar-thumb,
 #newsletters-container::-webkit-scrollbar-thumb,
 #ham-sites-container::-webkit-scrollbar-thumb,
@@ -466,6 +471,7 @@ main {
   border: 2px solid var(--paper-2);
 }
 #plans-container::-webkit-scrollbar-thumb:hover,
+#guides-container::-webkit-scrollbar-thumb:hover,
 #primers-container::-webkit-scrollbar-thumb:hover,
 #newsletters-container::-webkit-scrollbar-thumb:hover,
 #ham-sites-container::-webkit-scrollbar-thumb:hover,
@@ -479,7 +485,8 @@ main {
 /* Category accent colors — cycle in source order. Stable even when
    groups are hidden by the search filter (nth-of-type doesn't re-index).
    Scoped per-container since each container restarts its own nth-of-type count. */
-#primers-container .plan-group:nth-of-type(1) { --cat: var(--olive); } /* Primers & Reference */
+#guides-container .plan-group:nth-of-type(1) { --cat: var(--teal); }  /* Every-Ham Guides */
+#primers-container .plan-group:nth-of-type(1) { --cat: var(--olive); } /* Primers */
 #plans-container .plan-group[data-category="overview"] { --cat: var(--olive); }
 #plans-container .plan-group[data-category="quarterwave verticals"] { --cat: var(--teal); }
 #plans-container .plan-group[data-category="halfwave verticals"] { --cat: var(--stamp); }
