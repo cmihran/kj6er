@@ -12,6 +12,7 @@
 //   beta:     optional, set to true to show a BETA label on the card
 
 const CATEGORY_ORDER = [
+  "Overview",
   "Quarterwave Verticals",
   "Halfwave Verticals",
   "Fullwave Verticals",
@@ -22,13 +23,14 @@ const CATEGORY_ORDER = [
 const PRIMERS_CATEGORY_ORDER = ["Primers & Reference"];
 
 const PLANS = [
-  // ---- Primers & Reference ----
+  // ---- Overview ----
   {
     name: "KJ6ER Antennas Family",
     specs: "Overview of the Complete KJ6ER Antenna Plans Portfolio",
-    category: "Primers & Reference",
+    category: "Overview",
     href: "https://bit.ly/KJ6ERAntennasFamily",
   },
+  // ---- Primers & Reference ----
   {
     name: "KJ6ER Antennas Primer 1",
     specs: "In-depth Research, Analyses and KJ6ER Antennas Guide",
