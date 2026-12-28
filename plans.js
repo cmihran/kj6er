@@ -72,12 +72,6 @@ const PLANS = [
     href: "https://bit.ly/KJ6ERSummerDoldrums",
   },
   {
-    name: "How to Operate Successfully During the Solar Minimum",
-    specs: "Operating Strategies and Playbook for the Solar Minimum",
-    category: "Primers & Reference",
-    href: "https://bit.ly/KJ6ERSolarMinimum",
-  },
-  {
     name: "Summer Field Day and Portable Antennas",
     specs: "Deploying KJ6ER Antennas during the ARRL Summer Field Day",
     category: "Primers & Reference",
