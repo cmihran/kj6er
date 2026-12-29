@@ -47,6 +47,12 @@ const PLANS = [
   },
   // ---- Every-Ham Guides (alphabetical) ----
   {
+    name: "Antenna Radiation to Propagation: The RF Journey",
+    specs: "Follow Your Signal from Antenna Fields to the Ionosphere",
+    category: "Every-Ham Guides",
+    href: "https://bit.ly/KJ6ERAntennaRadiation",
+  },
+  {
     name: "Common-Mode Current (CMC): The Unwanted Antenna",
     specs: "What is CMC, Why RF Choking is Essential and Effective",
     category: "Every-Ham Guides",
