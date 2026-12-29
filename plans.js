@@ -51,6 +51,7 @@ const PLANS = [
     specs: "Follow Your Signal from Antenna Fields to the Ionosphere",
     category: "Every-Ham Guides",
     href: "https://bit.ly/KJ6ERAntennaRadiation",
+    beta: true,
   },
   {
     name: "Common-Mode Current (CMC): The Unwanted Antenna",
