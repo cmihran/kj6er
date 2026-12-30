@@ -2,6 +2,10 @@
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+// Media Coverage count
+const featuredCount = document.getElementById("featured-count");
+if (featuredCount) featuredCount.textContent = document.querySelectorAll("#featured-container .featured > li").length;
+
 // =========================================================
 // Plans rendering
 // =========================================================
