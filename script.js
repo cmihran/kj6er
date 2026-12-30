@@ -2,9 +2,10 @@
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-// Media Coverage count
-const featuredCount = document.getElementById("featured-count");
-if (featuredCount) featuredCount.textContent = document.querySelectorAll("#featured-container .featured > li").length;
+// Entry counts for the lists written directly in index.html
+document.querySelectorAll("[data-auto-count]").forEach((el) => {
+  el.textContent = el.closest(".plan-group").querySelectorAll(":scope > ul > li").length;
+});
 
 // =========================================================
 // Plans rendering

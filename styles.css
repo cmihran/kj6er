@@ -434,11 +434,11 @@ main {
   scrollbar-color: var(--rule) transparent;
 }
 #newsletters-container,
-#ham-sites-container { max-height: 280px; }
+#ham-sites-container { max-height: 322px; }
 /* Tall enough for three song cards with their Lyrics strips */
-#music-container { max-height: 404px; }
+#music-container { max-height: 446px; }
 @media (max-width: 600px) {
-  #music-container { max-height: 524px; }
+  #music-container { max-height: 566px; }
 }
 #music-container:has(.lyrics[open]) { max-height: min(75vh, 640px); }
 #featured-container { max-height: 262px; }
@@ -488,6 +488,9 @@ main {
 #guides-container .plan-group:nth-of-type(1) { --cat: var(--teal); }  /* Every-Ham Guides */
 #primers-container .plan-group:nth-of-type(1) { --cat: var(--olive); } /* Primers */
 #featured-container .plan-group { --cat: var(--teal); } /* Media Coverage */
+#newsletters-container .plan-group { --cat: var(--stamp); }
+#ham-sites-container .plan-group { --cat: var(--teal); }
+#music-container .plan-group { --cat: var(--stamp); }
 #plans-container .plan-group[data-category="overview"] { --cat: var(--olive); }
 #plans-container .plan-group[data-category="quarterwave verticals"] { --cat: var(--teal); }
 #plans-container .plan-group[data-category="halfwave verticals"] { --cat: var(--stamp); }
