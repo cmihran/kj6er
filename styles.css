@@ -160,6 +160,22 @@ a:focus-visible {
   max-width: 46ch;
   color: var(--ink-2);
 }
+.nowrap { white-space: nowrap; }
+/* Phones: keep the license box on one line, clear of the corner labels.
+   Letter spacing flexes so its 41 characters fill the card width. */
+@media (max-width: 740px) {
+  .qsl-card { padding-top: 48px; }
+}
+@media (max-width: 519px) {
+  .qsl-card { padding-left: 12px; padding-right: 12px; }
+  .hero__eyebrow {
+    padding: 5px 8px;
+    font-size: 10px;
+    letter-spacing: min(calc((100vw - 90px) / 41 - 6px), 0.28em);
+    white-space: nowrap;
+  }
+  .hero__tagline > span { display: block; text-wrap: balance; }
+}
 .hero__image {
   display: block;
   margin: 22px auto 0;
